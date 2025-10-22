@@ -1,0 +1,11 @@
+{
+    "test.md": {
+        "guest_visible": false
+    },
+    "tutorial.md": {
+        "guest_visible": true
+    },
+    "testtt.md": {
+        "guest_visible": true
+    }
+}
